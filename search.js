@@ -15,3 +15,10 @@ function handleKeyPress(event) {
     searchFunction();
   }
 }
+
+// Keep the copyright year in the footer current
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('.copyright-year').forEach(function (el) {
+    el.textContent = new Date().getFullYear();
+  });
+});
