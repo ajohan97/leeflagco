@@ -1,0 +1,85 @@
+/* Shared layout fixes, loaded after each page's own styles */
+
+/* Keep the footer at the bottom of short pages */
+body {
+  min-height: 100vh;
+}
+
+.footer {
+  margin-top: auto;
+}
+
+#no-results {
+  padding: 50px;
+}
+
+/* Tablets and small laptops: the fixed 1200px layout was cut off at the sides */
+@media (min-width: 769px) and (max-width: 1320px) {
+
+  .header-text-container,
+  .intro-container,
+  .new-releases-container,
+  .shop-container,
+  .nav-bar,
+  .container,
+  .footer-container {
+    box-sizing: border-box;
+    max-width: 100%;
+  }
+
+  .header-text-container,
+  .intro-container,
+  .nav-bar,
+  .container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .left-text {
+    font-size: 22px;
+  }
+
+  .search-container {
+    margin-right: 20px;
+  }
+
+  .square-search-bar {
+    width: 180px;
+  }
+
+  .wrapper {
+    width: 100%;
+  }
+
+  .sidebar {
+    flex-shrink: 0;
+  }
+
+  .content-container {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .shop-container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .small-images-container {
+    flex-wrap: wrap;
+  }
+
+  .left-column,
+  .right-column {
+    min-width: 0;
+  }
+
+  .right-column {
+    margin-right: 1rem;
+  }
+
+  .large-image-container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
